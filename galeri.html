@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Dokumentasi - Forum Pemuda Pangkalan Sepuluh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="index.html" class="brand">
+    <img src="img/LOGO.jpeg" alt="Logo Forum Pemuda Pangkalan Sepuluh" class="brand-logo">
+    <span>Forum Pemuda Pangkalan Sepuluh</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="galeri.html" class="active">Galeri</a></li>
+      <li><a href="keanggotaan.html">Keanggotaan</a></li>
+      <li><a href="transparansi.html">Transparansi</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="page-header">
+    <div class="container">
+      <h1>Galeri Dokumentasi</h1>
+      <p>Arsip foto dan video kegiatan Forum Pemuda Pangkalan Sepuluh berdasarkan acara dan tahun.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <!-- Tombol Filter Kategori -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Semua Dokumentasi</button>
+        <button class="filter-btn" data-filter="sosial">Aksi Sosial</button>
+        <button class="filter-btn" data-filter="olahraga">Olahraga & Seni</button>
+        <button class="filter-btn" data-filter="2026">Tahun 2026</button>
+      </div>
+
+      <div class="grid-3">
+        <div class="card gallery-item" data-category="sosial">
+          <img src="https://placehold.co/400x260/e2e8f0/1e293b?text=Kerja+Bakti+Lingkungan" alt="Kerja Bakti" loading="lazy">
+          <span class="card-meta">Aksi Sosial • 2026</span>
+          <h3>Kerja Bakti Saluran Air</h3>
+          <p>Gotong royong pembersihan lingkungan bersama warga Pangkalan Sepuluh.</p>
+        </div>
+
+        <div class="card gallery-item" data-category="olahraga">
+          <img src="https://placehold.co/400x260/e2e8f0/1e293b?text=Turnamen+Futsal+FP10" alt="Turnamen Futsal" loading="lazy">
+          <span class="card-meta">Olahraga & Seni • 2026</span>
+          <h3>Pangkalan Sepuluh Cup</h3>
+          <p>Pertandingan final futsal antar-RT dengan antusiasme tinggi dari pemuda.</p>
+        </div>
+
+        <div class="card gallery-item" data-category="2026">
+          <img src="https://placehold.co/400x260/e2e8f0/1e293b?text=Pelatihan+Digital+UMKM" alt="Pelatihan UMKM" loading="lazy">
+          <span class="card-meta">Pelatihan • 2026</span>
+          <h3>Workshop UMKM Lokal</h3>
+          <p>Sesi pendampingan pemasaran online bagi pelaku usaha kecil di lingkungan sekitar.</p>
+        </div>
+      </div>
+
+      <!-- Bagian Video Dokumentasi -->
+      <div class="section-title" style="margin-top: 3rem;">
+        <h2>Arsip Video Kegiatan</h2>
+        <p>Tautan liputan dokumentasi video melalui kanal resmi organisasi.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Aftermovie Peringatan HUT RI ke-81 Pangkalan Sepuluh</h3>
+          <p style="margin-bottom: 1rem;">Rangkuman rangkaian lomba rakyat, malam puncak seni pemuda, dan pembagian hadiah warga.</p>
+          <a href="https://youtube.com" target="_blank" class="btn btn-outline">Tonton di YouTube →</a>
+        </div>
+        <div class="card">
+          <h3>Profil Singkat Forum Pemuda Pangkalan Sepuluh</h3>
+          <p style="margin-bottom: 1rem;">Video pengenalan pengurus, program unggulan, dan ajakan kolaborasi untuk pemuda setempat.</p>
+          <a href="https://instagram.com" target="_blank" class="btn btn-outline">Lihat Reels Instagram →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-bottom">
+    &copy; 2026 Forum Pemuda Pangkalan Sepuluh.
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
